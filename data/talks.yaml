@@ -55,12 +55,12 @@
 
 - id: "2627-genovese"
   uid: "2627-grenovese@seminar.cs.unibo.it"
-  last_modified: "2026-10-12 17:00"
-  sequence: 1
-  datetime: "2026-12-03 14:30"
+  last_modified: "2026-12-02 23:00"
+  sequence: 2
+  datetime: "2026-12-10 15:00"
   duration_minutes: 60
   location: "aula Seminari 2"
-  warning: null
+  warning: "unusual time!"
   speaker: "Gabriele Genovese"
   speaker_url: "https://gabrigeno.cappuccino.ovh/"
   affiliation: "Université Côte d'Azur, Unibo"
