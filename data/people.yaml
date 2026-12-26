@@ -160,6 +160,20 @@
       arrival: "2025-11-01"
       departure: null
 
+- id: "jelic"
+  first_name: "Milena"
+  last_name: "Jelić"
+  affiliations: "[Unibo](https://www.unibo.it/)"
+  email: "milena.jelic2@unibo.it"
+  webpage: "https://www.unibo.it/sitoweb/milena.jelic2"
+  dblp: null
+  photo: null
+  interests: []
+  periods:
+    - status: "phd"
+      arrival: "2026-12-01"
+      departure: "2029-11-30"
+
 - id: "lancelot"
   first_name: "Adrienne"
   last_name: "Lancelot"
