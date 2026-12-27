@@ -41,7 +41,7 @@
 #   uid: "2627-example@seminar.cs.unibo.it"
 #   last_modified: "2026-MM-DD HH:MM"
 #   sequence: 0
-#   datetime: "2026-MM-DD 14:00"
+#   datetime: "2027-MM-DD 14:30"
 #   duration_minutes: 60
 #   location: "ROOM TO FILL"
 #   warning: null
@@ -52,6 +52,27 @@
 #   abstract: null
 #   slides: null
 #   url: null
+
+- id: "2627-volpe"
+  uid: "2627-volpe@seminar.cs.unibo.it"
+  last_modified: "2026-12-27 19:00"
+  sequence: 0
+  datetime: "2027-01-14 14:30"
+  duration_minutes: 60
+  location: "aula Seminari 2"
+  warning: null
+  speaker: "Stefano Volpe"
+  speaker_url: "https://foxy.codeberg.page/"
+  affiliation: "University of Southern Denmark"
+  title: "Higher-Order Bialgebraic Denotational Semantics"
+  abstract: |-
+    The bialgebraic _abstract GSOS_ framework by Turi and Plotkin provides an elegant categorical approach to modelling the operational and denotational semantics of programming languages. This framwork has recently been extended to higher-order languages, preserving compositionality of bisimilarity.
+    
+    In my Ph.D. project, I am showing how, even in the case of higher-order languages, operational semantics built bialgebically induce adequate denotational semantics.
+    
+    The involved approaches capture existing accounts of denotational semantics such as semantic domains built via general step-indexing, previously introduced on a per-language basis, and are shown to be applicable to a wide range of different higher-order languages, e.g. simply typed and untyped languages, or languages with computational effects such as probabilistic or non-deterministic branching.
+  slides: "https://foxy.codeberg.page/research/locally-final-coalgebras-for-denotational-semantics.pdf"
+  url: "https://dx.doi.org/10.1145/3828693"
 
 - id: "2627-genovese"
   uid: "2627-grenovese@seminar.cs.unibo.it"
