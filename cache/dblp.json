@@ -1,7 +1,7 @@
 {
   "authors": {
     "146/2078": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "books/sp/17/DragoniGLMMMS17",
         "books/sp/20/BravettiGMTZ20",
@@ -105,6 +105,7 @@
         "journals/infsof/GiallorenzoMMMPP26",
         "journals/internet/PalmaGMTZ24",
         "journals/itpro/PalmaGMTZ23",
+        "journals/jlap/PalmaGMTZ27",
         "journals/jss/BacchianiBGGZZ25",
         "journals/peerj-cs/BerardiGMMMP22",
         "journals/peerj-cs/GiallorenzoMG24",
@@ -126,7 +127,7 @@
       "name": "Saverio Giallorenzo"
     },
     "199/1997": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/csl/LagoGG23",
         "conf/esop/BartheCLG20",
@@ -172,7 +173,7 @@
       "name": "Francesco Gavazzo"
     },
     "22/6590": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/birthday/LaneveP08",
         "conf/birthday/LaneveP19",
@@ -293,7 +294,7 @@
       "name": "Luca Padovani"
     },
     "220/3433": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/esop/GavazzoTV24",
         "conf/fossacs/LancelotMMV26",
@@ -333,7 +334,7 @@
       "name": "Gabriele Vanoni"
     },
     "32/1979": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "books/sp/20/BravettiGMTZ20",
         "books/sp/24/BacchianiBGMZ24",
@@ -535,6 +536,7 @@
         "journals/itpro/PalmaGMTZ23",
         "journals/jlap/BravettiZ20",
         "journals/jlap/GouwMZ19",
+        "journals/jlap/PalmaGMTZ27",
         "journals/jlp/BravettiZ07",
         "journals/jlp/BravettiZ07a",
         "journals/jlp/BusiZ08",
@@ -574,7 +576,7 @@
       "name": "Gianluigi Zavattaro"
     },
     "333/1354": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/fscd/CerdaMS25",
         "conf/mfcs/CerdaS26",
@@ -591,7 +593,7 @@
       "name": "Rémy Cerda"
     },
     "342/7235": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/fossacs/AccattoliL24",
         "conf/fossacs/LancelotMMV26",
@@ -610,7 +612,7 @@
       "name": "Adrienne Lancelot"
     },
     "40/646": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/aisc/AspertiC10",
         "conf/aplas/AccattoliCW25",
@@ -719,7 +721,7 @@
       "name": "Claudio Sacerdoti Coen"
     },
     "405/6547": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/concur/HirschkoffQS25",
         "conf/concur/QuemeraisJSS26",
@@ -730,7 +732,7 @@
       "name": "Iwan Quémerais"
     },
     "409/6083": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/forte/GenoveseLGTV25",
         "conf/ictac/GenoveseGLT26"
@@ -738,7 +740,7 @@
       "name": "Gabriele Genovese"
     },
     "436/0458": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/lics/LagoFP26",
         "journals/corr/abs-2604-27986"
@@ -746,7 +748,7 @@
       "name": "Guido Fiorillo"
     },
     "437/3327": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/mkm/PizzoC26",
         "conf/rc/PizzoC26",
@@ -755,7 +757,7 @@
       "name": "Nicolò Pizzo"
     },
     "44/3105": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "books/cu/20/Lago20",
         "conf/aaai/LagoPT02",
@@ -1028,7 +1030,7 @@
       "name": "Ugo Dal Lago"
     },
     "56/3713": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "books/sp/17/GuidiLMM17",
         "books/sp/sensoria2011/BartolettiCLMSVZ11",
@@ -1209,7 +1211,7 @@
       "name": "Ivan Lanese"
     },
     "63/5617": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/aplas/AvanziniEM12",
         "conf/cade/AvanziniMS08",
@@ -1271,7 +1273,7 @@
       "name": "Martin Avanzini"
     },
     "l/CosimoLaneve": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/acsd/CarpinetiLM05",
         "conf/alp/LaneveM92",
@@ -1401,7 +1403,7 @@
       "name": "Cosimo Laneve"
     },
     "m/SMartini": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "conf/birthday/000120",
         "conf/cie/LagoM06",
@@ -1469,7 +1471,7 @@
       "name": "Simone Martini 0001"
     },
     "s/DavideSangiorgi": {
-      "fetched_at": "2026-12-30T13:01:30+00:00",
+      "fetched_at": "2026-12-31T13:20:57+00:00",
       "keys": [
         "books/cu/12/PousS12",
         "books/cu/12/SR2012",
@@ -18203,6 +18205,23 @@
       "type": "article",
       "venue": "J. Log. Algebraic Methods Program., pp. 100889",
       "year": 2023
+    },
+    "journals/jlap/PalmaGMTZ27": {
+      "authors": [
+        "Giuseppe De Palma",
+        "Saverio Giallorenzo",
+        "Jacopo Mauro",
+        "Matteo Trentin",
+        "Gianluigi Zavattaro"
+      ],
+      "electronic_url": "https://doi.org/10.1016/J.JLAMP.2026.101206",
+      "first_seen": "2026-12-31T13:20:57+00:00",
+      "informal": false,
+      "key": "journals/jlap/PalmaGMTZ27",
+      "title": "Multi-controller custom serverless scheduling: Formalisation and a cloud-edge implementation.",
+      "type": "article",
+      "venue": "J. Log. Algebraic Methods Program., pp. 101206",
+      "year": 2027
     },
     "journals/jlp/BravettiZ07": {
       "authors": [
